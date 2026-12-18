@@ -33,6 +33,6 @@ Name specific commands executed and their results. If some tests could not be ru
 - [ ] My change adheres to the project's architecture and coding guidelines (`AGENTS.md` / `CONTRIBUTING.md`).
 - [ ] Existing component, UI, and application patterns are preserved unless change is explicitly requested.
 - [ ] Focused unit or integration tests are added/updated for changed behavior.
-- [ ] No unnecessary or commercial dependencies were introduced (prefer free, open-source dependencies).
+- [ ] No unnecessary or commercial dependencies were introduced. For your information: any new dependency must meet this repository's approval.
 - [ ] Builds and tests pass cleanly without suppressing compiler warnings.
 - [ ] If AI assistance was used, the description clearly discloses how it helped.
